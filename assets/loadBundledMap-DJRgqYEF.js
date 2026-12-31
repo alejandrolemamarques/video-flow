@@ -1,1 +1,0 @@
-const e="/video-flow/assets/default-video-flow-guKCJPnk.json";let t;function n(){return t??=fetch(e).then(o=>{if(!o.ok)throw new Error("Could not load the bundled map.");return o.json()}).catch(o=>{throw t=void 0,o}),t}export{n as loadBundledMap};
